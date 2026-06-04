@@ -1,0 +1,183 @@
+{
+  "heading": "G9NL_Interjections(MCQs)",
+  "topics": [
+    {
+      "heading": "Interjections",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": ["Select the interjection in the following sentence:<br><b><i>\"Alas, there was nothing left to be done by the time they arrived.\"</i></b>"],
+    "options": [
+      { "text": "nothing" },
+      { "text": "Alas" },
+      { "text": "arrived" },
+      { "text": "time" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following best identifies the function of the underlined word in the sentence below?<br><b><i>\"<u>Ah</u>, so that is what you meant all along.\"</i></b>"],
+    "options": [
+      { "text": "Emotive interjection" },
+      { "text": "Volitive interjection" },
+      { "text": "Noun" },
+      { "text": "Cognitive interjection" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Identify the sentence that<b> uses a word as a secondary interjection rather than its typical part of speech.</b>"],
+    "options": [
+      { "text": "\"Wow! That was the most spectacular sunset I have ever seen.\"" },
+      { "text": "\"Ouch! I did not see that step coming.\"" },
+      { "text": "\"Now, let us think about this carefully before we decide.\"" },
+      { "text": "\"Gosh! I had no idea it would turn out this way.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following interjections best demonstrates a regional slang in informal spoken English?"],
+    "options": [
+      { "text": "\"Oh!\"" },
+      { "text": "\"Blimey!\"" },
+      { "text": "\"Hmm!\"" },
+      { "text": "\"Aha!\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Choose the underlined word that doesn't function as an interjection but as a different part of speech."],
+    "options": [
+      { "text": "\"<u><b>Oh</b></u>! I completely forgot about the meeting.\"" },
+      { "text": "\"<u><b>Good grief</b></u>, that was a long journey.\"" },
+      { "text": "\"She gave a <u><b>good</b></u> performance despite her nerves.\"" },
+      { "text": "<u><b>Hey</b></u>! You dropped your keys back there.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["In the following sentence, what type of interjection is used?<br><b><i>\"Yes! That is exactly the answer I was looking for.\"</i></b>"],
+    "options": [
+      { "text": "Cognitive" },
+      { "text": "Emotive" },
+      { "text": "Volitive" },
+      { "text": "Agreement" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following is a primary interjection?"],
+    "options": [
+      { "text": "Good" },
+      { "text": "Why" },
+      { "text": "Sure" },
+      { "text": "Wow" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Select the interjection in the following sentence:<br><b><i>\"Well, I suppose we could try a different approach altogether.\"</i></b>"],
+    "options": [
+      { "text": "Suppose" },
+      { "text": "different" },
+      { "text": "approach" },
+      { "text": "Well" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which of the following best identifies the function of the underlined word in the sentence below?<br><b><i>\"<u>Ouch</u>! That was a terrible fall.\"</i></b>"],
+    "options": [
+      { "text": "Cognitive interjection" },
+      { "text": "Volitive interjection" },
+      { "text": "Emotive interjection" },
+      { "text": "Adjective" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["In the following sentence, what type of interjection is used?<br><b><i>\"<u>Look</u>! There is a shooting star right above us.\"</i></b>"],
+    "options": [
+      { "text": "Emotive" },
+      { "text": "Agreement" },
+      { "text": "Cognitive" },
+      { "text": "Volitive" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the most appropriate word:<br><b><i>The audience rose to their feet after the scientist delivered a __________ presentation on the future of renewable energy.</i></b>"],
+    "options": [
+      { "text": "Verger" },
+      { "text": "Vestry" },
+      { "text": "Stupendous" },
+      { "text": "Peroration" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word Peroration?"],
+    "options": [
+      { "text": "A church official who assists during services" },
+      { "text": "The concluding section of a speech, often intended to inspire or persuade the audience" },
+      { "text": "A meeting room used by local councils" },
+      { "text": "An exceptionally large or impressive achievement" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the following sentence using the correct option:<br><b><i>Before the wedding ceremony began, the minister met with the attendants in the __________ to discuss the order of the service.</i></b>"],
+    "options": [
+      { "text": "Vestry" },
+      { "text": "Oration" },
+      { "text": "Stupendous" },
+      { "text": "Verger" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is the meaning of the word Verger?"],
+    "options": [
+      { "text": "A person responsible for assisting with church services and maintaining order in a church" },
+      { "text": "A formal and ceremonial speech delivered to an audience" },
+      { "text": "The final paragraph of a written argument" },
+      { "text": "An event that attracts a very large crowd" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the following sentence using the most suitable word:<br><b><i>The governor's __________ called upon citizens to work together during difficult times, and its powerful conclusion earned widespread praise.</i></b>"],
+    "options": [
+      { "text": "Vestry" },
+      { "text": "Verger" },
+      { "text": "Oration" },
+      { "text": "Stupendous" }
+    ],
+    "answer": 2
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
